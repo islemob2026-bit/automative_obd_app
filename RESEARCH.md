@@ -495,6 +495,41 @@ Same VIN-form architecture everywhere → one generic Playwright "OEM recall che
 3. **Localised owner's manuals**: Renault portal already serves PL/CS/SK/HU/RO/BG/HR/SR/LT/LV/ET/TR/EL/RU/UK (same crawler works per `/{lang}/renault-{model}/{section}`; e.g. PL `user-manual.renault.com/pl/dane-techniczne/czesci-zamienne-i-naprawy` ✅).
 4. **Forums confirmed as the only "free" wiring/torque source** → link-out community layer + curated, cited torque table; authoritative torque/wiring remains OEM hourly RMI (§5B).
 5. **Torque Genie** (§9.1) and Russian/Polish forum tables agree on common values (e.g. wheel nut 110 Nm, Clio/208 caliper 70–90 Nm) — useful cross-check for a first curated dataset.
+
+---
+
+## 11. Alternatives to OEM portals (third-party repair data for Renault / Peugeot)
+
+Verified 2026-12-15 (page checks) — for when you don't want Renault ASOS / Stellantis Service Box.
+
+### 11.1 EU-strong workshop aggregators (best fit for Renault/Peugeot)
+| Provider | What you get | Price / access | Check |
+|---|---|---|---|
+| **HaynesPro – WorkshopData** (Infopro Digital Automotive) | Full EU workshop data: **wiring diagrams, fuses & relays, repair manuals, repair times, adjustment data, fluids, recalls, technical drawings, TSBs (SmarTSB), known fixes (SmartCASE), guided diagnostics (VESA)** | UK reseller list: **Mechanic Pack £55/mo · Electronic Pack £69/mo** (adds wiring diagrams, fuses & relays, repair times, VESA) **· Full Pack £89/mo** (adds SmartCASE, TSBs) — 2 users, monthly, free trial; 4-user tiers exist | ✅ `logicat.co.uk/pricing/` 200 |
+| **TecAlliance – TecRMI** | OEM-compliant repair, maintenance & diagnostic data + verified real-world repair cases; designed for **white-label / API embedding** (workshops, distributors, e-commerce) | Commercial licence; **web service docs** `tecrmi-services.tecalliance.net` | ✅ `tecalliance.net/solutions/tecrmi` 200 |
+| **Autodata** (Solera) | Repair data incl. wiring diagrams, timing, torque, service schedules; API for developers | Subscription (quote via `autodata-group.com`) + API `developer.autodata-group.com` | docs found; global pricing page 504 from here |
+| **Bosch ESI[tronic]** | Diagnostic + repair info (cars/trucks), sold via Bosch distributors | Licence/subscription (UK price-list PDFs public) | search hits |
+| **Vivid WorkshopData** | Legacy EU workshop data (same Infopro family as HaynesPro) | Licence | search hits |
+| **RTA / E.T.A.I** (`fr-rta.haynes.com`) | French-market model manuals (Renault/Peugeot): torque, wiring, step-by-step; print + digital | Per-model book/digital, cheap | ✅ 200 |
+
+### 11.2 US/NA-centric (weaker on Renault/Peugeot EU models)
+| Provider | Price seen | Notes | Check |
+|---|---|---|---|
+| **ALLDATA** (AutoZone) | **$209/mo Repair · $249/mo Collision** (US list) | "95% of vehicles", OEM-accurate procedures, specs, TSBs, DTCs, wiring diagrams; has Europe country sites | ✅ `alldata.com/us/en/plp` 200 |
+| **Mitchell 1 ProDemand** (Snap-on) | Lease via `buymitchell1.net` | US/Canada focus | search hits |
+| **Identifix** (Solera) | ~$239–$298/mo reported by third parties | Known fixes / hotspot diagnostics | search hits |
+| Chilton, Motor Information Systems | legacy subscriptions | US | — |
+
+### 11.3 DIY / free tier
+- **Haynes AllAccess** online manuals — **$34.99/month** (12 payments) for Cars/Trucks/SUVs, US site ✅ 200. DIY-level, good for consumer-facing "how to" links.
+- Free community layer already catalogued in §9–§10 (auto-doc club localised, Scegliauto, YouTube Data API, forums, parts EPC diagrams).
+
+### 11.4 Licensing reality (important)
+- These portals are sold as **per-seat reference subscriptions** — you can use them internally (research, building your own curated notes), but **you cannot redistribute their content inside your app** without a **data/API redistribution licence**.
+- For embedding in a product, the realistic partners are **Infopro Digital Automotive (HaynesPro data integration)**, **TecAlliance (TecRMI web service)**, **Solera (Autodata API / Identifix)** or an **OEM data agreement** (Renault ASOS, Stellantis).
+- For "reference lookup" by a licensed technician, the cheapest mix is: **OEM hourly packs** (€9.50/h Stellantis, Renault 1 h work pack) for occasional needs + **HaynesPro Electronic/Full pack** (≈€69–89/mo per 2 seats) as an everyday alternative; **RTA** books for French DIY citations.
+
+**Recommendation for this project:** use **HaynesPro (Electronic/Full)** as the human reference alternative to OEM portals, **TecRMI** as the candidate for programmatic/API integration, **RTA** for French-market citations, and keep OEM hourly access for dealer-level procedures — while the free layer (owner's manuals, recalls, DTCs, parts diagrams) stays as already built.
 | 25 | **Renault owner's manuals** (placement, fuse/relay, how-to) | `https://www.user-manual.renault.com/fr` (search by model / plate / VIN; e.g. `/fr/renault-clio/entretien`) | No | ✅ 200, official free |
 | 26 | **Peugeot eGuides** (placement, fuse/relay, how-to) | `https://public.servicebox.peugeot.com/APddb/index.html` → HTML + PDF (e.g. `…/modeles/208.p2/eGuide_p21_ed01-20/pdfs/9999_9999_401_fr-FR.pdf`) | No | ✅ 200, official free |
 | 27 | StartMyCar fuse box diagrams | `https://www.startmycar.com/renault/clio/info/fusebox/2019/clio-v` | No | link verified (third-party) |
