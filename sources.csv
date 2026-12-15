@@ -1,0 +1,101 @@
+name,region,type,endpoint_or_url,auth,access,live_check
+NHTSA vPIC VIN decode,US,api,https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/{VIN}?format=json,none,free,ok 200
+NHTSA recalls,US,api,https://api.nhtsa.gov/recalls/recallsByVehicle?make=&model=&modelYear=,none,free,ok 200
+NHTSA complaints,US,api,https://api.nhtsa.gov/complaints/complaintsByVehicle?make=&model=&modelYear=,none,free,ok 200
+NHTSA vehicle makes,US,api,https://api.nhtsa.gov/products/vehicle/makes?modelYear=2020&issueType=r,none,free,ok 200
+NHTSA bulk flat files,US,bulk,https://static.nhtsa.gov/odi/ffdd/,none,free,not tried
+fueleconomy.gov,US,api,https://www.fueleconomy.gov/ws/rest/vehicle/menu/make?year=2020,none,free,503 maintenance
+RappelConso V2 (Opendatasoft),FR,api,https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records,none,open,ok (Renault 85 / Peugeot 178)
+RappelConso dataset page,FR,portal,https://www.data.gouv.fr/api/1/datasets/?q=rappel+conso,none,open,ok
+Safety Gate internal API,EU,api,https://ec.europa.eu/safety-gate-alerts/public/api/notification/carousel/? (POST),none,undocumented,ok 200
+Safety Gate enums/countries,EU,api,https://ec.europa.eu/safety-gate-alerts/public/api/enum/list,none,undocumented,ok 200
+Renault VIN recall checker,FR,web-form,https://www.renault.fr/rappel-renault.html,none,playwright only,page ok
+Peugeot VIN recall checker,FR,web-form,https://www.peugeot.fr/tools/campagnes-de-rappel.html,none,playwright only,page ok
+ADEME Car Labelling,FR,api,https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/lines,none,open,ok (3604 rows / 55 fields / 384 Renault)
+DVSA Vehicle Recalls API docs,UK,docs,https://documentation.vehicle-recalls.api.gov.uk/,key,write-side only,docs ok
+DVSA MOT History API docs,UK,docs,https://documentation.history.mot.api.gov.uk/,key,keyed,docs only
+UK check vehicle recall,UK,web,https://www.gov.uk/check-vehicle-recall,none,playwright,not tried
+KBA recalls DE,DE,web,https://www.kba.de,none,playwright,old url 404
+DTC database,global,dataset,https://github.com/Wal33D/dtc-database,none,free (check licence),repo ok (28220 codes)
+OBD code lists,global,dataset,https://github.com/obdb,none,free,search hit
+HuggingFace OBD codes,global,dataset,https://huggingface.co/datasets/Epitech/obd-codes-fine-tune,none,free,search hit
+Renault ASOS / Dialogys,FR,licensed,https://asos.renault.com/,account,subscription,domain ok
+Stellantis Service Box,FR,licensed,https://public.servicebox.peugeot.com/,subscription,licensed,domain ok
+TecAlliance TecDoc,EU,licensed,https://www.tecalliance.net/,licence,commercial,live ok
+HaynesPro (Infopro),EU,licensed,https://www.infopro-digital-automotive.com/haynespro/,licence,commercial,live ok
+ALLDATA / Mitchell1 / Autodata / RTA,US/EU,licensed,vendor sites,licence,commercial,not verified
+Renault owner's manuals,FR,official-manual,https://www.user-manual.renault.com/fr,none,free (playwright/PDF),ok 200 (model/plate/VIN search)
+Peugeot eGuides (APddb),FR,official-manual,https://public.servicebox.peugeot.com/APddb/index.html,none,free (playwright/PDF),ok 200 (HTML + PDF per model)
+StartMyCar fuse diagrams,global,third-party,https://www.startmycar.com/renault/clio/info/fusebox/2019/clio-v,none,link-out only,link verified
+car-box.info fuse diagrams,EU,third-party,https://car-box.info/renault/clio/5-bf-2019-2024.html,none,link-out only,link verified
+fuseandrelay.com,EU,third-party,https://fuseandrelay.com/peugeot/208-2g.html,none,link-out only,link verified
+bezpieczniki.net,EU,third-party,https://bezpieczniki.net/en/renault-clio-v-2019-2022-bezpieczniki-schemat/,none,link-out only,link verified
+Auto-doc club guides,FR,third-party,https://club.auto-doc.fr/manuals/renault/clio/clio-v-bf,none,link-out only,link verified
+Scegliauto video tutorials,FR,third-party,https://www.scegliauto.com/fr/video/renault/tutorial/90788/,none,link-out only,link verified
+YouTube Data API,global,api,https://www.googleapis.com/youtube/v3/search,api key,quota,not tried
+Torque Genie (Renault),FR,free-web,https://torque-genie.pirug.fr/en/torque-specs/renault/,none,free HTML,ok (4 gen / 35 values)
+Torque Genie (Peugeot),FR,free-web,https://torque-genie.pirug.fr/en/torque-specs/peugeot/,none,free HTML,ok (6 gen / 54 values)
+Open Labor Project API,US,api,https://openlaborproject.com/developers/torque-specs-api/,free API key,freemium (US-focused),docs 200; HTML behind Cloudflare
+freetorquespecs.com,global,free-web,https://freetorquespecs.com/,none,free HTML,search hit
+bookingautomotive.com torque,global,free-web,https://bookingautomotive.com/torque,none,free HTML,search hit
+VINrichment OEM service data API,global,commercial-api,https://www.vinrichment.com/oem-service-data-api/,paid,commercial,search hit
+TorqueNode API,global,commercial-api,https://torquenode.com/,paid,commercial,search hit
+CarSpecsAPI,global,commercial-api,https://carspecsapi.com/vehicle-data-api,paid,commercial,search hit
+Auto-Data.net API,global,commercial-api,https://api.auto-data.net/documentation,paid,commercial,search hit
+Autodata API,EU,commercial-api,https://developer.autodata-group.com/,licence,commercial,search hit
+TecDoc Web Service (TecAlliance),EU,commercial-api,https://developer.tecalliance.cn/en/,licence,commercial,search hit
+workshop-manuals.com (free factory manuals),US,free-web,https://workshop-manuals.com/renault/,none,free HTML (old models only),ok (Renault 1982-85; Peugeot 1982-94)
+charm.li / lemon-manuals.la,US,free-web,https://charm.li/,none,free HTML (US/CA only),ok
+diagnostdata.com / autofixdata.net,EU,avoid,https://diagnostdata.com/peugeot/,none,anti-bot; unverifiable provenance,403 / CAPTCHA - avoid
+mastertuning Renault DF codes,FR,free-web,https://www.mastertuning.it/dtc/en/list/renault,none,free HTML,ok (103 DF codes)
+autodiag-france PSA fault codes,FR,free-web,https://www.autodiag-france.com/en/blogs/infos/liste-complete-des-codes-defauts-psa-peugeot-citroen-ds,none,free HTML,ok
+garajo PSA fault codes,UK,free-web,https://garajo.co.uk/fault-codes/psa,none,free HTML,search hit (1791 DTC)
+troublecodes.net Peugeot,US,free-web,https://www.troublecodes.net/peugeotcodes/,none,free HTML,search hit
+carcoding fault codes,global,free-web,https://carcoding.app/en/fault-codes/make/psa/,none,free HTML,search hit (7087 codes)
+obd2db.com,global,free-web,https://obd2db.com/,none,free HTML,search hit
+github obdb / dtcdb / odxtools,global,open-source,https://github.com/obdb,none,open source,search hits
+SoloCatalog Renault/Dacia parts EPC,FR,free-web+api,https://solocatalog.com/catalogue/renault,account,free browse / API priced,ok (102 model catalogues)
+7zap Renault/Peugeot EPC,EU,third-party,https://7zap.com/en/catalog/cars/renault/,none,link-out,Cloudflare 403 headless
+partSouq / catalogs-parts / oemly / catcar,global,third-party,https://partsouq.com/en/catalog/genuine/locate?c=Renault,none,link-out,search hits
+KBA recall database (DE),DE,free-web,https://www.kba-online.de/rrdb/buerger/,none,free HTML,ok 200
+Car-Recalls.eu,EU,free-web,https://car-recalls.eu/,none,free HTML,ok 200 (5517 recalls)
+data.europa.eu VSB recalls database,UK,open-data,https://data.europa.eu/data/datasets/vehicle-safety-branch-recalls-database,none,open data,search hit (page flaky headless)
+MAC SDS recall campaigns API,EU,commercial-api,https://www.macsds.com/en/services/recall-campaigns,paid,commercial,search hit
+EEA CO2 monitoring passenger cars,EU,open-data,https://data.europa.eu/data/datasets/5018ec17-2348-4c92-8761-6f2377bbd1c0,none,open data,ok 200
+Vehicle Specs & CO2 API (EEA-derived),EU,api,https://rapidapi.com/regains-regains-default/api/vehicle-specs-co2-api2,rapidapi key,free tier,article ok (137010 EU versions)
+Apex DB,EU,commercial,https://apex-db.org/,paid,commercial,ok 200 (43077 variants)
+VDID,EU,commercial,https://vdid.eu/,unknown,unknown,HTTP/2 error headless
+HistoVec,FR,official-web,https://histovec.interieur.gouv.fr/histovec/,owner login,official report,ok 200
+data.gouv.fr immatriculations routieres,FR,open-data,https://www.data.gouv.fr/datasets/immatriculations-de-vehicules-routiers,none,open data,ok 200
+Wenmar Open VIN decoder,global,open-source-api,https://open.wenmarpro.com/docs,none,free no key,ok 200
+opencars vin-decoder-api,global,open-source,https://github.com/opencars/vin-decoder-api,none,open source,ok 200
+DDT4All,FR,open-source,https://github.com/cedricp/ddt4all,none,open source,ok 200
+PyRen,FR,open-source,https://gitlab.com/py_ren/pyren,none,open source,ok 200
+Renault PL recall VIN checker,PL,web-form,https://www.renault.pl/aktualizacja-produktow.html,none,playwright only,ok 200
+Peugeot PL recall VIN checker,PL,web-form,https://www.peugeot.pl/lacza/Kampanie-przywolawcze.html,none,playwright only,search hit
+Renault RO recall VIN checker,RO,web-form,https://www.renault.ro/rechemare-in-service.html,none,playwright only,search hit
+Peugeot RO recall VIN checker,RO,web-form,https://www.peugeot.ro/intretinere-si-service/intretinere-vehicul/campanii-de-rechemare.html,none,playwright only,ok 200 (VIN VF3/VR3)
+Peugeot SK recall page,SK,web-form,https://www.peugeot.sk/servis-a-prislusenstvo/popredajne-sluzby/zvolavacie-akcie.html,none,playwright only,search hit
+Peugeot TR recall VIN checker,TR,web-form,https://www.peugeot.com.tr/tools/gonullu-geri-cagirma.html,none,playwright only,search hit
+Rosstandart recall open data (RU),RU,open-data,https://easy.gost.ru/opendata/7706406291-recallcampaigns/,none,open data,search hit; 504 from here
+akcjeserwisowe.pl,PL,free-web,https://akcjeserwisowe.pl/,none,free HTML,ok 200 (6137 campaigns / 150 makes)
+zvolavacka.sk,SK,free-web,https://zvolavacka.sk/category/renault/,none,free HTML,search hit
+RAR Romania recalls,RO,free-web,https://www.rarom.ro/?page_id=300784,none,free HTML,search hit; 504 from here
+sanayi.gov.tr recalls,TR,open-data,https://sanayi.gov.tr/piyasa-gozetimi-ve-denetimleri/geri-cagirma-faaliyetleri,none,free HTML,search hit
+UOKiK dangerous products,PL,open-data,https://uokik.gov.pl/bip/powiadomienia-o-produktach-niebezpiecznych,none,free HTML,search hit
+forum-mechanika.pl,PL,forum,https://forum-mechanika.pl/threads/renault-schematy-elektryczne.358/,none,link-out (login for attachments),ok 200
+renault.auto.com.pl / peugeot.auto.com.pl,PL,forum,https://renault.auto.com.pl/forum/,none,link-out,search hits
+klubrenault.pl / klubclio.pl / forum.samnaprawiam.com,PL,forum,https://klubrenault.pl/forum/viewforum.php?f=13,none,link-out,search hits
+reno.ro,RO,forum,https://www.reno.ro/,none,link-out,search hits
+forum.renaultclub.cz / peugeotclub.eu / dieselpower.cz,CZ/SK,forum,https://forum.renaultclub.cz/,none,link-out,search hits
+renaultforum.hu / forum.index.hu,HU,forum,https://renaultforum.hu/,none,link-out,search hits
+club-renault.ru / peugeot-club.net / peugeot-lab.ru / autoprogs.ru,RU,forum,https://www.club-renault.ru/forum/,none,link-out,search hits
+drive2.ru,RU,community,https://www.drive2.ru/,none,link-out,DDoS-Guard 403 headless
+renault-club.com.ua,UA,forum,https://www.renault-club.com.ua/forum/103/,none,link-out,search hit
+renault.start.bg,BG,forum,https://renault.start.bg/,none,link-out,search hit
+renaultclub.lt / elektronika.lt,LT,forum,https://www.renaultclub.lt/forum/,none,link-out,search hits
+iauto.lv,LV,forum,https://iauto.lv/forums/forum/renault,none,link-out,search hit
+renaultfanclub.com / donanimhaber.com,TR,forum,https://www.renaultfanclub.com/,none,link-out,search hits
+club.autodoc.{pl,ro,hu,bg,gr,lt,lv} localised DIY guides,EU,third-party,https://club.autodoc.pl/manuals/renault/clio/clio-v-bf,none,link-out,search hits
+diagnostdata.com/.ru / autogener.ru / manuals4car.ru,East EU,avoid,https://diagnostdata.ru/,none,anti-bot; unverifiable provenance,challenges - avoid
+Renault owner manual localised (PL etc.),EU,official-manual,https://www.user-manual.renault.com/pl/dane-techniczne/czesci-zamienne-i-naprawy,none,free,ok 200

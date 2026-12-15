@@ -1,0 +1,17 @@
+{
+  "name": "vehicle-data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Vehicle data research + crawler (Renault/Peugeot manuals -> local images + MongoDB)",
+  "scripts": {
+    "crawl": "node crawler/crawl.ts",
+    "query": "node crawler/query.ts"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65",
+    "mongodb": "^6.10.0",
+    "pdfjs-dist": "^4.10.38",
+    "playwright-core": "^1.48.0"
+  }
+}

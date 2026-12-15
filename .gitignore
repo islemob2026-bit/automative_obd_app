@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# crawled artifacts (regenerate with `node crawler/crawl.ts`)
+data/pdfs/
+data/images/
+*.log
+
+# tooling / local
+.playwright-mcp/
+search-results.json
+
+# unrelated local folders
+flexy-digital-products-dz/
