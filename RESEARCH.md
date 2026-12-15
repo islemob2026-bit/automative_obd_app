@@ -572,6 +572,30 @@ The EU has just strengthened this: **Delegated Regulation (EU) 2026/699** (23 Ma
 
 ### 12.6 Bottom line
 There is **no legal free full copy** of HaynesPro / Autodata / TecDoc / Service Box / Dialogys / RTA. The best *free* paths are: **HaynesPro 2-week trial**, **ASOS school/training account** if eligible, **library card** (US content), and the **free layer we already crawl**. For professional use, the **€9.50/h Stellantis Service Box** or Renault hourly Work Pack buys the actual OEM wiring + torque + procedures — and under Reg. (EU) 2026/699 an OEM that refuses or over-restricts that access can be **formally complained about** to the approval authority.
+
+### 12.7 One-hour capture budget (what fits in a 1-hour OEM Work Pack / Service Box session)
+Estimates are planning assumptions for one model (Clio V / 208) — per-model totals are not visible before login.
+
+| Approach | Docs saved in ~50 usable minutes | Volume | Comment |
+|---|---|---|---|
+| Manual browsing (open → print to PDF / save) | **20–50 documents** | 5–50 MB | 1–3 min per doc; enough for 1 job or 1 system |
+| Playwright-assisted, human-paced (≈6–15 s/doc: navigate + print-to-PDF) | **200–500 documents** | 50–300 MB | Realistic target for a planned 1-hour session |
+| Unattended bulk (1–3 docs/s) | 2,000–8,000 docs — **not acceptable** | GBs | Breaches typical licence terms; only with a written OEM data licence |
+
+What that buys for **one model** (typical OEM RMI content):
+
+| Content | Typical size for a model | In 1 scripted hour | In 1 manual hour |
+|---|---|---|---|
+| Labour times (time scales) | one table/export, 1,000–3,000 operations | **~100%** | ~100% (save/export the table) |
+| Maintenance schedule | 1–5 pages | **100%** | 100% |
+| Torque specs / spec sheets | dozens of pages; 10–40 per engine family | **all pages for 1–2 engine families** | 5–15 pages (1 engine) |
+| Wiring diagrams | 150–400 circuit diagrams per model | **150–400** (most/all, as PDFs) | 30–60 |
+| TSBs | 50–300 documents | index + 50–150 docs | 10–25 |
+| Repair methods | 2,000–6,000 documents | **~5–15%** (~300–500) | ~1–2% (10–30, 1 job) |
+| DTC tables / fuses & relays | a few pages | **100%** | 100% |
+| **Normalised DB footprint** | — | 200–500 docs → **~5–30 MB** text/tables JSON + PDFs 50–300 MB | 0.5–3 MB JSON |
+
+**1-hour playbook (scripted, targeted):** before buying the pack, prepare a queue of URLs from the free index/parts/owner-manual layer; in the session (1) export labour times, (2) pull all wiring diagrams for the model, (3) pull torque/spec pages for the target engine, (4) save TSB list + top TSBs, (5) save the 20–50 repair methods for the most common jobs, (6) save maintenance schedule + fuse/relay pages. That yields near-complete coverage for the jobs you care about in a single €9.50 hour; a **full-model** dump of every repair method is a multi-hour job and is better bought as a **data licence** (TecRMI / Autodata / HaynesPro / OEM agreement) than harvested hour by hour.
 | 25 | **Renault owner's manuals** (placement, fuse/relay, how-to) | `https://www.user-manual.renault.com/fr` (search by model / plate / VIN; e.g. `/fr/renault-clio/entretien`) | No | ✅ 200, official free |
 | 26 | **Peugeot eGuides** (placement, fuse/relay, how-to) | `https://public.servicebox.peugeot.com/APddb/index.html` → HTML + PDF (e.g. `…/modeles/208.p2/eGuide_p21_ed01-20/pdfs/9999_9999_401_fr-FR.pdf`) | No | ✅ 200, official free |
 | 27 | StartMyCar fuse box diagrams | `https://www.startmycar.com/renault/clio/info/fusebox/2019/clio-v` | No | link verified (third-party) |
