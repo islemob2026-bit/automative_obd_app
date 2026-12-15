@@ -596,6 +596,31 @@ What that buys for **one model** (typical OEM RMI content):
 | **Normalised DB footprint** | — | 200–500 docs → **~5–30 MB** text/tables JSON + PDFs 50–300 MB | 0.5–3 MB JSON |
 
 **1-hour playbook (scripted, targeted):** before buying the pack, prepare a queue of URLs from the free index/parts/owner-manual layer; in the session (1) export labour times, (2) pull all wiring diagrams for the model, (3) pull torque/spec pages for the target engine, (4) save TSB list + top TSBs, (5) save the 20–50 repair methods for the most common jobs, (6) save maintenance schedule + fuse/relay pages. That yields near-complete coverage for the jobs you care about in a single €9.50 hour; a **full-model** dump of every repair method is a multi-hour job and is better bought as a **data licence** (TecRMI / Autodata / HaynesPro / OEM agreement) than harvested hour by hour.
+
+### 12.8 HaynesPro free trial — what's inside and a 14-day evaluation plan
+HaynesPro is actually a **free two-week trial** (not 1 week): requested via Infopro's form `marketing.infopro-digital-automotive.com/en-gb/haynespro-free-trial` (e3technical access) or resellers — Logicat (UK/IE/FR/ES) has a "request access to a free trial" form for WorkshopData/Jaltest/E-training; `red.haynespro.com/FreeTrial.aspx` (callback form). Trial content per Infopro/vendor pages (✅ verified):
+- **HaynesPro Tech** — maintenance schedules, adjustment data, lubricants/fluids, repair manuals/procedures, **labour/repair times**, technical drawings, recalls.
+- **HaynesPro Electronics** — **wiring diagrams, fuses & relays**, component locations, diagnostics.
+- **HaynesPro Smart** — **VESA™** guided diagnostics (up to 7 fault codes at once: descriptions, components to test, verified fixes, expert tips via **SmartCASE™**, TSBs via **SmartFIX™**, related recalls), EV/hybrid database.
+- Coverage claims: 125 makes, **3M+ repair methods, 1M+ wiring diagrams**, 27 languages, "99% of European vehicles", OEM-based; delivery for products = portal-to-portal SSO, **web services API**, or standalone licences.
+
+**What 14 days realistically lets you capture (evaluation use):**
+
+| Pace | Docs/day | Over 14 days | What it covers for Clio V + 208 |
+|---|---|---|---|
+| Manual, 1–2 h/day | 20–100 | 300–1,400 | All wiring diagrams (150–400/model), labour times, maintenance, torque pages for 1–2 engines, 50–150 TSBs, 50–200 repair methods |
+| Targeted script, 2 h/day | 400–1,000 | 5,000–14,000 | **Full repair-method set (~2,000–6,000/model) + all diagrams + labour times + TSBs** for 1–2 models |
+
+⚠️ The trial is an **evaluation licence, single user, no redistribution / no bulk export into a shipped product** — treat captures as evaluation evidence and notes; for embedding in the app use HaynesPro Web Services / portal-to-portal integration, a TecRMI/Autodata licence, or OEM hourly capture (§12.7).
+
+**14-day plan (Renault/Peugeot focus):**
+1. **D1–D2 – coverage audit:** confirm Clio V (2019+), Captur II, Mégane IV, 208 II (P21), 2008 II (P24), 308 III, all engines (petrol/diesel/hybrid/EV); count wiring diagrams, fuse/relay pages, repair times, TSBs, SmartCASE entries per model.
+2. **D3–D5 – priority jobs capture:** front/rear brakes, timing belt/chain, clutch, alternator/starter, battery, cabin/air filter, EGR, turbo, injectors — save torque tables + wiring diagram + method + labour time for each.
+3. **D6–D7 – wiring & fuses:** full circuit index for one model; check HV/EV safety procedures and ADAS calibration procedures.
+4. **D8–D9 – accuracy spot-check:** compare 5 procedures/torque values against OEM hourly access (€9.50) — validate HaynesPro vs OEM.
+5. **D10 – diagnostics:** run VESA on common Renault DF / PSA P codes; capture SmartCASE known fixes + SmartFIX TSB links; check recalls integration.
+6. **D11–D12 – commercial options:** get quotes for portal-to-portal SSO vs HaynesPro Web Services / data licence (vs TecRMI, Autodata API).
+7. **D13–D14 – decision:** licence for product embedding, or keep trial for internal evaluation + OEM hourly for reference + the free crawled layer in-app.
 | 25 | **Renault owner's manuals** (placement, fuse/relay, how-to) | `https://www.user-manual.renault.com/fr` (search by model / plate / VIN; e.g. `/fr/renault-clio/entretien`) | No | ✅ 200, official free |
 | 26 | **Peugeot eGuides** (placement, fuse/relay, how-to) | `https://public.servicebox.peugeot.com/APddb/index.html` → HTML + PDF (e.g. `…/modeles/208.p2/eGuide_p21_ed01-20/pdfs/9999_9999_401_fr-FR.pdf`) | No | ✅ 200, official free |
 | 27 | StartMyCar fuse box diagrams | `https://www.startmycar.com/renault/clio/info/fusebox/2019/clio-v` | No | link verified (third-party) |
