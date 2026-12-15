@@ -530,6 +530,48 @@ Verified 2026-12-15 (page checks) — for when you don't want Renault ASOS / Ste
 - For "reference lookup" by a licensed technician, the cheapest mix is: **OEM hourly packs** (€9.50/h Stellantis, Renault 1 h work pack) for occasional needs + **HaynesPro Electronic/Full pack** (≈€69–89/mo per 2 seats) as an everyday alternative; **RTA** books for French DIY citations.
 
 **Recommendation for this project:** use **HaynesPro (Electronic/Full)** as the human reference alternative to OEM portals, **TecRMI** as the candidate for programmatic/API integration, **RTA** for French-market citations, and keep OEM hourly access for dealer-level procedures — while the free layer (owner's manuals, recalls, DTCs, parts diagrams) stays as already built.
+
+---
+
+## 12. Legitimate free / low-cost access routes (no cracked or pirated copies)
+
+> **Policy:** cracked/pirated builds of HaynesPro, Autodata, TecDoc, Service Box, Dialogys, RTA or leaked OEM PDF bundles are copyright infringement and a common malware vector — **excluded from this research**. What follows is legal free access only (verified 2026-12-15).
+
+### 12.1 Free trials & evaluation
+| Route | What you get | Link | Check |
+|---|---|---|---|
+| **HaynesPro two-week free trial** (Infopro Digital Automotive, via e3technical) | Full repair procedures, technical data, **wiring diagrams** — no obligation | `marketing.infopro-digital-automotive.com/en-gb/haynespro-free-trial`, `red.haynespro.com/FreeTrial.aspx`, reseller `logicat.co.uk/free_trial/` | ✅ 200 ("free two-week trial") |
+
+### 12.2 Public-library subscriptions (free with a library card)
+| Resource | Provider | Access | Coverage | Check |
+|---|---|---|---|---|
+| **ChiltonLibrary** | Gale | Free with participating public library card (e.g. Madison Public Library, Kansas City Public Library, Pima County) | US-market vehicles (maintenance, repair, wiring, TSBs) — useful for US models, weak for Renault/Peugeot EU | library pages via search ✅ |
+| **Auto Repair Source** | EBSCO | Free via participating library | US-market vehicles | ✅ product page |
+
+### 12.3 Academic / training / institutional accounts
+- **Renault ASOS** explicitly offers account types for **"Établissement technique scolaire" (vocational schools) and "Centre de formation" (training centres)** alongside garages — students/training centres can request access through the official portal (`asos.renault.com/home`, `r-campus.dcs2.renault.com`). ✅ (account types listed on ASOS home)
+- Stellantis offers **free technical information for Periodic Roadworthiness Testing centres** and free owner guides + parts catalogue (its Dec 2026 price list, §5B).
+- **SERMI** — EU scheme for security-related repair info (keys/immobiliser); independent operators get accredited access. Search-verified.
+
+### 12.4 Regulatory route — OEMs must give independent operators access (cheap/standardised)
+The EU has just strengthened this: **Delegated Regulation (EU) 2026/699** (23 Mar 2026, OJ 3 Jun 2026, **in force 23 Jun 2026**) rewrote Annex X of Reg. (EU) 2018/858 (Thomson/Wessing analysis, 22 Jul 2026 ✅):
+- Manufacturers must give independent operators **unrestricted, non-discriminatory access to repair & maintenance information (RMI)** — including wiring diagrams, **ADAS/DCAS repair & calibration**, **HV battery diagnostics/repair**, **software versions & variant coding**, diagnostic & programming functions — via 3 equivalent access channels (serial OBD, Ethernet/API/local wireless, remote).
+- RMI packages per **ISO 18541**; **API-based VIN-related information packages + electronic maintenance log from June 2027**; web services for independent diagnostic-tool makers by **23 Dec 2026**.
+- Security-gateway conditions narrowed to a fixed list (Appendix 4): reading DTCs/VIN with universal OBD scanners needs no device authentication; no permanent server link for simple calibrations.
+- Enforcement: **formal complaint to the approval authority (decision within 3 months)**, type-approval suspension, fines up to **€30,000 per non-compliant vehicle**, civil litigation — CJEU **C-296/22 (Carglass)** already struck down extra access conditions.
+- Commission overview: `single-market-economy.ec.europa.eu/.../access-vehicle-repair-and-maintenance-information_en` ✅ 200.
+- Access remains fee-based but must be **time-based and reasonable** (Stellantis **€9.50 / hour**, Renault **1-hour Work Pack**; see §5B) — that is the legitimate "pay €9.50 and get the OEM diagrams/torque for the day" route.
+- Related: **Right-to-repair Directive (EU) 2024/1799** applies from **31 July 2026** (consumer repair rights; Commission news 31 Jul 2026 ✅).
+
+### 12.5 Genuinely free data (already catalogued above)
+- Owner's manuals (Renault `user-manual.renault.com`, Peugeot `APddb`) — placement, fuse maps, owner how-to (**crawled**, §5A).
+- NHTSA vPIC/recalls/complaints, RappelConso, Safety Gate, ADEME, EEA CO₂, KBA, car-recalls.eu, akcjeserwisowe.pl, Rosstandart open data (§2–§3, §9–§10).
+- DTC lists: `Wal33D/dtc-database`, mastertuning DF codes, autodiag-france PSA codes (§4, §9.3).
+- Open-source diagnostics: PyRen, DDT4All (§9.6); open VIN decoders: Wenmar Open, opencars (§9.5).
+- Community guides & torque sheets: Torque Genie, Auto-doc clubs (localised), forums (PL/RU/CZ/RO…), YouTube Data API — link-out only (§9–§10).
+
+### 12.6 Bottom line
+There is **no legal free full copy** of HaynesPro / Autodata / TecDoc / Service Box / Dialogys / RTA. The best *free* paths are: **HaynesPro 2-week trial**, **ASOS school/training account** if eligible, **library card** (US content), and the **free layer we already crawl**. For professional use, the **€9.50/h Stellantis Service Box** or Renault hourly Work Pack buys the actual OEM wiring + torque + procedures — and under Reg. (EU) 2026/699 an OEM that refuses or over-restricts that access can be **formally complained about** to the approval authority.
 | 25 | **Renault owner's manuals** (placement, fuse/relay, how-to) | `https://www.user-manual.renault.com/fr` (search by model / plate / VIN; e.g. `/fr/renault-clio/entretien`) | No | ✅ 200, official free |
 | 26 | **Peugeot eGuides** (placement, fuse/relay, how-to) | `https://public.servicebox.peugeot.com/APddb/index.html` → HTML + PDF (e.g. `…/modeles/208.p2/eGuide_p21_ed01-20/pdfs/9999_9999_401_fr-FR.pdf`) | No | ✅ 200, official free |
 | 27 | StartMyCar fuse box diagrams | `https://www.startmycar.com/renault/clio/info/fusebox/2019/clio-v` | No | link verified (third-party) |

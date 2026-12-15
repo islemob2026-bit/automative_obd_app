@@ -109,3 +109,10 @@ ALLDATA,AutoZone,licensed,https://www.alldata.com/us/en/plp,subscription,referen
 Mitchell 1 ProDemand,US,licensed,https://buymitchell1.net/mm5/merchant.mvc?Screen=PROD&Store_Code=M1&Product_Code=PDC&Category_Code=ONLINE,lease,quote,search hit
 Identifix (Solera),US,licensed,https://www.identifix.com/,subscription,~$239-298/mo reported,search hits
 Haynes AllAccess,US,licensed,https://haynesmanualsallaccess.com/en-us/buy-now/,subscription,$34.99/mo (12 payments),ok 200
+HaynesPro free trial,EU,free-trial,https://marketing.infopro-digital-automotive.com/en-gb/haynespro-free-trial,none,free 2-week trial,ok 200
+ChiltonLibrary (via public library),US,library,https://www.madisonpubliclibrary.org/resources/eresources/chiltonlibrary-auto-repair,library card,free with card,library pages via search
+EBSCO Auto Repair Source (via library),US,library,https://about.ebsco.com/products/research-databases/auto-repair-source,library card,free with card,product page ok
+Renault ASOS academic account,FR,official,https://asos.renault.com/home,none,school/training account types listed,ok
+EU RMI Commission page,EU,regulation,https://single-market-economy.ec.europa.eu/sectors/automotive-industry/technical-harmonisation/access-vehicle-repair-and-maintenance-information_en,none,official info,ok 200
+Delegated Reg (EU) 2026/699 analysis,EU,regulation,https://www.taylorwessing.com/en/insights-and-events/insights/2026/07/new-eu-rules-on-access-to-vehicle-data-and-repair-information,none,legal analysis,ok 200 (in force 23 Jun 2026)
+Right-to-repair Directive 2024/1799 news,EU,regulation,https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_en,none,official info,ok 200

@@ -30,7 +30,7 @@ for (const url of urls) {
         title: document.title,
         len: t.length,
         h: [...document.querySelectorAll("h1,h2")].map((x) => x.textContent?.trim()).filter(Boolean).slice(0, 6),
-        snippet: t.slice(0, 2000),
+        snippet: t.slice(0, 20000),
       };
     });
     console.log(`\n========== ${url}\n[${r?.status()}] ${info.title} | textLen=${info.len}`);
